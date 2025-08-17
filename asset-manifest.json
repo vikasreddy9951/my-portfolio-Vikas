@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/vikasreddy9951/my-portfolio-Vikas.git/static/css/main.46228559.css",
-    "main.js": "/vikasreddy9951/my-portfolio-Vikas.git/static/js/main.9ef9fa0a.js",
-    "static/js/453.c173b4f9.chunk.js": "/vikasreddy9951/my-portfolio-Vikas.git/static/js/453.c173b4f9.chunk.js",
-    "index.html": "/vikasreddy9951/my-portfolio-Vikas.git/index.html",
-    "main.46228559.css.map": "/vikasreddy9951/my-portfolio-Vikas.git/static/css/main.46228559.css.map",
-    "main.9ef9fa0a.js.map": "/vikasreddy9951/my-portfolio-Vikas.git/static/js/main.9ef9fa0a.js.map",
-    "453.c173b4f9.chunk.js.map": "/vikasreddy9951/my-portfolio-Vikas.git/static/js/453.c173b4f9.chunk.js.map"
+    "main.css": "/my-portfolio-Vikas/static/css/main.46228559.css",
+    "main.js": "/my-portfolio-Vikas/static/js/main.43c322f1.js",
+    "static/js/453.c173b4f9.chunk.js": "/my-portfolio-Vikas/static/js/453.c173b4f9.chunk.js",
+    "index.html": "/my-portfolio-Vikas/index.html",
+    "main.46228559.css.map": "/my-portfolio-Vikas/static/css/main.46228559.css.map",
+    "main.43c322f1.js.map": "/my-portfolio-Vikas/static/js/main.43c322f1.js.map",
+    "453.c173b4f9.chunk.js.map": "/my-portfolio-Vikas/static/js/453.c173b4f9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.46228559.css",
-    "static/js/main.9ef9fa0a.js"
+    "static/js/main.43c322f1.js"
   ]
 }
