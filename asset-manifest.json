@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vikasreddy9951/my-portfolio-Vikas.git/static/css/main.46228559.css",
+    "main.js": "/vikasreddy9951/my-portfolio-Vikas.git/static/js/main.9ef9fa0a.js",
+    "static/js/453.c173b4f9.chunk.js": "/vikasreddy9951/my-portfolio-Vikas.git/static/js/453.c173b4f9.chunk.js",
+    "index.html": "/vikasreddy9951/my-portfolio-Vikas.git/index.html",
+    "main.46228559.css.map": "/vikasreddy9951/my-portfolio-Vikas.git/static/css/main.46228559.css.map",
+    "main.9ef9fa0a.js.map": "/vikasreddy9951/my-portfolio-Vikas.git/static/js/main.9ef9fa0a.js.map",
+    "453.c173b4f9.chunk.js.map": "/vikasreddy9951/my-portfolio-Vikas.git/static/js/453.c173b4f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.46228559.css",
+    "static/js/main.9ef9fa0a.js"
+  ]
+}
